@@ -15,4 +15,10 @@ https://github.com/Klerith/fernando-skills
 npx skills@latest add Klerith/fernando-skills
 ```
 
-## Hola Mundo
+## Commands
+
+- `npm run dev` — Next.js dev server (Turbopack) at http://localhost:3000
+- `npm run build` — production build
+- `npm run start` — serve the production build (run `build` first)
+- `npm run lint` — ESLint flat config (`eslint.config.mjs`, Next core-web-vitals + TypeScript rules)
+- `npx tsc --noEmit` — type-check (no script defined; `strict` is on in `tsconfig.json`)
