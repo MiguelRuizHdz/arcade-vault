@@ -2,24 +2,15 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Commands
-
-Package manager is npm (`package-lock.json`).
-
-- `npm run dev` — Next.js dev server (Turbopack) at http://localhost:3000
-- `npm run build` — production build
-- `npm run start` — serve the production build (run `build` first)
-- `npm run lint` — ESLint flat config (`eslint.config.mjs`, Next core-web-vitals + TypeScript rules)
-- `npx tsc --noEmit` — type-check (no script defined; `strict` is on in `tsconfig.json`)
-
-There is no test runner configured, so there is no way to run a single test yet. If you add one, document its command here.
-
 ## Architecture
 
 - Next.js 16 with the App Router (`app/`). There are no `pages/` routes, no API routes, and no data layer yet. The app is still the `create-next-app` scaffold: `app/page.tsx` is the boilerplate home page and `app/layout.tsx` sets Geist fonts and placeholder metadata.
 - Styling is Tailwind CSS v4. `app/globals.css` imports `tailwindcss` and maps CSS variables to theme colors via `@theme inline`. Dark mode follows `prefers-color-scheme`. Tailwind is wired through `@tailwindcss/turbopack` in `next.config.ts`, not PostCSS.
 - `next.config.ts` enables several experimental or non-default flags: `experimental.agentFeedback`, `cacheComponents`, and `partialPrefetching`. Account for them when changing data fetching or caching.
 - Path alias `@/*` maps to the repository root (`tsconfig.json`).
+
+## Skills
+Usa siempre /frontend-design para diseñar interfaces de usuario.
 
 ## Project intent
 
